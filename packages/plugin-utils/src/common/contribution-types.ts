@@ -224,6 +224,7 @@ export interface PluginPackageView {
     visibility?: PluginViewVisibility;
     /** Initial size of the view relative to the other views in its container, like the CSS `flex` property. */
     initialSize?: number;
+    order?: number;
 }
 
 export interface PluginPackageViewWelcome {
@@ -231,6 +232,7 @@ export interface PluginPackageViewWelcome {
     contents: string;
     when?: string;
     enablement?: string;
+    order?: number;
 }
 
 export interface PluginPackageCommand {

@@ -861,7 +861,8 @@ export function readView(rawView: RawView): RawView {
         when: rawView.when,
         type: rawView.type,
         visibility: PLUGIN_VIEW_VISIBILITIES.find(visibility => visibility === rawView.visibility),
-        initialSize: Number.isFinite(rawView.initialSize) && rawView.initialSize! > 0 ? rawView.initialSize : undefined
+        initialSize: Number.isFinite(rawView.initialSize) && rawView.initialSize! > 0 ? rawView.initialSize : undefined,
+        order: rawView.order
     };
 }
 
