@@ -31,7 +31,7 @@ import { Disposable } from '@theia/core/lib/common/disposable';
 import { EditorManager } from '@theia/editor/lib/browser';
 import { MonacoEditorService } from '@theia/monaco/lib/browser/monaco-editor-service';
 import { SelectableTreeNode } from '@theia/core/lib/browser/tree/tree-selection';
-import { AnsiConsoleItem } from './ansi-console-item';
+import { AnsiConsoleItem } from './ansi-console-item.js';
 import { ClipboardService } from '@theia/core/lib/browser/clipboard-service';
 
 export const ConsoleOptions = Symbol('ConsoleWidgetOptions');

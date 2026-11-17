@@ -26,7 +26,7 @@ import { waitForEvent } from '@theia/core/lib/common/promise-util';
 import { EDITOR_CONTEXT_MENU, EDITOR_LINENUMBER_CONTEXT_MENU, EditorManager } from '@theia/editor/lib/browser';
 import { DebugSessionManager } from './debug-session-manager.js';
 import { DebugWidget } from './view/debug-widget.js';
-import { SourceBreakpoint } from './breakpoint/breakpoint-marker.js';
+import { DataBreakpoint, SourceBreakpoint, DataBreakpointSource, DataBreakpointSourceType } from './breakpoint/breakpoint-marker.js';
 import { BreakpointManager } from './breakpoint/breakpoint-manager.js';
 import { DebugConfigurationManager } from './debug-configuration-manager.js';
 import { DebugState, DebugSession } from './debug-session.js';

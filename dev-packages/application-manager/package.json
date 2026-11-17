@@ -43,6 +43,7 @@
     "@theia/bundle-plugin": "1.77.0",
     "@theia/ffmpeg": "1.77.0",
     "@theia/plugin-utils": "1.77.0",
+    "@babel/preset-env": "^7.29.7",
     "@types/fs-extra": "^4.0.15",
     "@types/semver": "^7.8.0",
     "esbuild": "^0.28.2",
