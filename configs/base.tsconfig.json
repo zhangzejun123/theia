@@ -4,7 +4,6 @@
     "skipLibCheck": true,
     "declaration": true,
     "declarationMap": true,
-    // TS 6 defaults `strict` to true; Theia keeps its explicit subset of strictness flags for now.
     "strict": false,
     "noImplicitAny": true,
     "noImplicitOverride": true,
@@ -19,12 +18,10 @@
     "resolveJsonModule": true,
     "allowSyntheticDefaultImports": true,
     "useDefineForClassFields": false,
-    // TS 6 defaults `types` to []; Node and Mocha globals are needed in all packages (specs live next to sources).
     "types": [
       "node",
       "mocha"
     ],
-    // TS 6 defaults this to true; Theia imports CSS for side effects without module declarations.
     "noUncheckedSideEffectImports": false,
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
@@ -34,6 +31,7 @@
     "lib": [
       "ES2023",
       "DOM",
+      "DOM.Iterable",
       "DOM.AsyncIterable"
     ],
     "sourceMap": true
