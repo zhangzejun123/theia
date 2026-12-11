@@ -279,12 +279,14 @@ export class TheiaMainApi implements ElectronMainApplicationContribution {
             event.returnValue = BrowserWindow.fromWebContents(event.sender)?.isFullScreen();
         });
 
-        ipcMain.handle(CHANNEL_READ_CLIPBOARD, () => clipboard.readText().catch(error => {
+        // Electron >= 44 returns promises from clipboard APIs, while older versions (e.g. 42) return plain values.
+        // `Promise.resolve` normalizes both signatures so this compiles against either version without changing behavior.
+        ipcMain.handle(CHANNEL_READ_CLIPBOARD, () => Promise.resolve(clipboard.readText()).catch(error => {
             console.warn('Could not read from the clipboard', error);
             return '';
         }));
         ipcMain.on(CHANNEL_WRITE_CLIPBOARD, (event, text) => {
-            clipboard.writeText(text).catch(error => console.warn('Could not write to the clipboard', error));
+            Promise.resolve(clipboard.writeText(text)).catch(error => console.warn('Could not write to the clipboard', error));
         });
 
         nativeKeymap.onDidChangeKeyboardLayout(() => {

@@ -14,7 +14,7 @@
     "@theia/re-exports": "1.77.0"
   },
   "peerDependencies": {
-    "electron": "44.9.1"
+    "electron": "42.8.1"
   },
   "theiaReExports": {
     "shared": {
